@@ -1,0 +1,547 @@
+[
+  {
+    "id": 1,
+    "nome": "Caderno Inteligente",
+    "descricao": "Mochila premium personalizada.",
+    "categoria": "escolar",
+    "preco": 30.90,
+    "imagemCatalogo": "img/IMAGEM PROD/minimalista/minimalista.png",
+    "imagemPrincipal": "img/IMAGEM PROD/minimalista/minimalistaprin.png",
+    "miniaturas": [
+      "img/IMAGEM PROD/minimalista/minimalistaprin.png",
+      "img/IMAGEM PROD/minimalista/miniat1.png",
+      "img/IMAGEM PROD/minimalista/miniat2.png",
+      "img/IMAGEM PROD/minimalista/miniat3.png"
+    ],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/minimalista/minimalistaprin.png"
+      },
+      {
+        "cor": "#243d69",
+        "img": "img/IMAGEM PROD/minimalista/minimalista (1).png"
+      },
+      {
+        "cor": "#000000",
+        "img": "img/IMAGEM PROD/minimalista/minimalista (2).png"
+      },
+      {
+        "cor": "#556B2F",
+        "img": "img/IMAGEM PROD/minimalista/minimalista (3).png"
+      },
+      {
+        "cor": "#696969",
+        "img": "img/IMAGEM PROD/minimalista/minimalista (4).png"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Caderno Simples",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "escolar",
+    "preco": 29.90,
+    "imagemCatalogo": "img/IMAGEM PROD/floral.png",
+    "imagemPrincipal": "img/IMAGEM PROD/floral 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#",
+        "img": "img/IMAGEM PROD/floral 2.png"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Planner Semanal",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "escolar",
+    "preco": 39.80,
+    "promocao": true,
+    "desconto": 20,
+    "imagemCatalogo": "img/IMAGEM PROD/planner/planner.png",
+    "imagemPrincipal": "img/IMAGEM PROD/planner/planner (1).png",
+    "miniaturas": [
+      "img/IMAGEM PROD/planner/planner (1).png",
+      "img/IMAGEM PROD/planner/miniat.png",
+      "img/IMAGEM PROD/planner/miniat2.png",
+      "img/IMAGEM PROD/planner/miniat3.png"
+    ],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/planner/planner (1).png"
+      },
+      {
+        "cor": "#8B4513",
+        "img": "img/IMAGEM PROD/planner/planner (2).png"
+      },
+      {
+        "cor": "#FAF0E6",
+        "img": "img/IMAGEM PROD/planner/planner (3).png"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Agenda Executiva",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "escolar",
+    "preco": 40.79,
+    "promocao": true,
+    "desconto": 15,
+    "imagemCatalogo": "img/IMAGEM PROD/agenda.png",
+    "imagemPrincipal": "img/IMAGEM PROD/agenda 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#",
+        "img": "img/IMAGEM PROD/agenda 2.png"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Estojo Couro",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "bags",
+    "preco": 25.90,
+    "imagemCatalogo": "img/IMAGEM PROD/estojo.png",
+    "imagemPrincipal": "img/IMAGEM PROD/estojo 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#000",
+        "img": "img/IMAGEM PROD/estojo 2.png"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Marcador Post-It",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "",
+    "preco": 9.70,
+    "imagemCatalogo": "img/IMAGEM PROD/post it.png",
+    "imagemPrincipal": "img/IMAGEM PROD/postit 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#000",
+        "img": "img/IMAGEM PROD/postit 2.png"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Washi Tape",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "",
+    "preco": 19.90,
+    "imagemCatalogo": "img/IMAGEM PROD/washitape.png",
+    "imagemPrincipal": "img/IMAGEM PROD/washitape 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#ffff",
+        "img": "img/IMAGEM PROD/washitape 2.png"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Caneta Premium",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "escrita",
+    "preco": 59.50,
+    "promocao": true,
+    "desconto": 30,
+    "imagemCatalogo": "img/IMAGEM PROD/canetapremium/canetapremi.png",
+    "imagemPrincipal": "img/IMAGEM PROD/canetapremium/canetapremium (2).png",
+    "miniaturas": [
+      "img/IMAGEM PROD/canetapremium/canetapremium (2).png",
+      "img/IMAGEM PROD/canetapremium/miniat3.png",
+      "img/IMAGEM PROD/canetapremium/miniat2.png",
+      "img/IMAGEM PROD/canetapremium/miniat.jpg"
+    ],
+    "variacoes": [
+      {
+        "cor": "#000",
+        "img": "img/IMAGEM PROD/canetapremium/canetapremium (2).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/canetapremium/canetapremium (1).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/canetapremium/canetapremium (5).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/canetapremium/canetapremium (4).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/canetapremium/canetapremium (3).png"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Kit Marca Texto",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "garrafas",
+    "preco": 27.90,
+    "imagemCatalogo": "img/IMAGEM PROD/marcatexto.png",
+    "imagemPrincipal": "img/IMAGEM PROD/marcatexto 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#FAF0E6",
+        "img": "img/IMAGEM PROD/agenda 2.png"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Kit Borracha",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "",
+    "preco": 18.99,
+    "imagemCatalogo": "img/IMAGEM PROD/borracha.png",
+    "imagemPrincipal": "img/IMAGEM PROD/borracha 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/borracha 2.png"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "nome": "KIT Lapiseiras",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "escrita",
+    "preco": 29.90,
+    "imagemCatalogo": "img/IMAGEM PROD/lapiseira.png",
+    "imagemPrincipal": "img/IMAGEM PROD/lapiseira 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/lapiseira 2.png"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "nome": "Kit Canetas Gel",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "escrita",
+    "preco": 32.90,
+    "promocao": true,
+    "desconto": 10,
+    "imagemCatalogo": "img/IMAGEM PROD/canetas.png",
+    "imagemPrincipal": "img/IMAGEM PROD/canetas 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/canetas 2.png"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "nome": "Brush Pen",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "escrita",
+    "preco": 36.90,
+    "imagemCatalogo": "img/IMAGEM PROD/brushpen/brushpen.png",
+    "imagemPrincipal": "img/IMAGEM PROD/brushpen/pbrushprin.png",
+    "miniaturas": [
+      "img/IMAGEM PROD/brushpen/pbrushprin.png",
+      "img/IMAGEM PROD/brushpen/miniat (2).png",
+      "img/IMAGEM PROD/brushpen/miniat 3.png"
+    ],
+    "variacoes": [
+      {
+        "cor": "#ffff",
+        "img": "img/IMAGEM PROD/brushpen/pbrushprin.png"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "nome": "Lápis de Cor",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "escrita",
+    "preco": 69.90,
+    "imagemCatalogo": "img/IMAGEM PROD/lapisdecor.png",
+    "imagemPrincipal": "img/IMAGEM PROD/lapisdecor 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/lapisdecor 2.png"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "nome": "Garrafa Inox",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "bottle",
+    "preco": 46.90,
+    "promocao": true,
+    "desconto": 25,
+    "imagemCatalogo": "img/IMAGEM PROD/garrafatermicoprin.png",
+    "imagemPrincipal": "img/IMAGEM PROD/garrafatermico 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/garrafatermico 2.png"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "nome": "Copo Medidor",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "bottle",
+    "preco": 89.90,
+    "imagemCatalogo": "img/IMAGEM PROD/copomedidor/copomedidor.png",
+    "imagemPrincipal": "img/IMAGEM PROD/copomedidor/copo (2).png",
+    "miniaturas": [
+      "img/IMAGEM PROD/copomedidor/copo (2).png",
+      "img/IMAGEM PROD/copomedidor/miniat.png",
+      "img/IMAGEM PROD/copomedidor/miniat2.png"
+    ],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/copomedidor/copo (2).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/copomedidor/copo (3).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/copomedidor/copo (1).png"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "nome": "Garrafa Térmica",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "bottle",
+    "preco": 31.90,
+    "imagemCatalogo": "img/IMAGEM PROD/garrafa 1.png",
+    "imagemPrincipal": "img/IMAGEM PROD/garrafa 12.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/garrafa 12.png"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "nome": "Garrafa Quencher",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "bottle",
+    "preco": 76.90,
+    "imagemCatalogo": "img/IMAGEM PROD/waterdrop/waterdrop.png",
+    "imagemPrincipal": "img/IMAGEM PROD/waterdrop/waterdrop 2.png",
+    "miniaturas": [
+      "img/IMAGEM PROD/waterdrop/waterdrop 2.png",
+      "img/IMAGEM PROD/waterdrop/miniat1.png",
+      "img/IMAGEM PROD/waterdrop/miniat2.png"
+    ],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/waterdrop/waterdrop 2.png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/waterdrop/waterdrop (2).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/waterdrop/waterdrop (1).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/waterdrop/waterdrop (3).png"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "nome": "Tote Bag",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "bags",
+    "preco": 122.90,
+    "promocao": true,
+    "desconto": 15,
+    "imagemCatalogo": "img/IMAGEM PROD/totebag/totebag (4).png",
+    "imagemPrincipal": "img/IMAGEM PROD/totebag/totebag (2).png",
+    "miniaturas": [
+      "img/IMAGEM PROD/totebag/totebag (2).png",
+      "img/IMAGEM PROD/totebag/miniat (1).png",
+      "img/IMAGEM PROD/totebag/miniat (2).png"
+    ],
+    "variacoes": [
+      {
+        "cor": "#000",
+        "img": "img/IMAGEM PROD/totebag/totebag (2).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/totebag/totebag (5).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/totebag/totebag (3).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/totebag/totebag (1).png"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "nome": "Mochila de Costas",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "bags",
+    "preco": 109.90,
+    "imagemCatalogo": "img/IMAGEM PROD/mochilauni/mochilauniprin.png",
+    "imagemPrincipal": "img/IMAGEM PROD/mochilauni/mochiladc (1).png",
+    "miniaturas": [
+      "img/IMAGEM PROD/mochilauni/mochiladc (2).png",
+      "img/IMAGEM PROD/mochilauni/mochiladc (4).png",
+      "img/IMAGEM PROD/mochilauni/mochiladc (5).png"
+    ],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/mochilauni/mochiladc (2).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/mochilauni/mochiladc (1).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/mochilauni/mochiladc (3).png"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "nome": "Necessaire",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "bags",
+    "preco": 29.90,
+    "imagemCatalogo": "img/IMAGEM PROD/necessaire.png",
+    "imagemPrincipal": "img/IMAGEM PROD/necessaire 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/necessaire 2.png"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "nome": "Kit Bags",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "bags",
+    "preco": 259.90,
+    "imagemCatalogo": "img/IMAGEM PROD/kitbags/kitbags.png",
+    "imagemPrincipal": "img/IMAGEM PROD/kitbags/kitbags 2.png",
+    "miniaturas": [
+      "img/IMAGEM PROD/kitbags/kitbags 2.png",
+      "img/IMAGEM PROD/kitbags/minatura (2).png",
+      "img/IMAGEM PROD/kitbags/minatura (1).png"
+    ],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/kitbags/kitbags 2.png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/kitbags/kitbag (1).png"
+      },
+      {
+        "cor": "#203E6B",
+        "img": "img/IMAGEM PROD/kitbags/kitbag (2).png"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "nome": "Calendário Anual",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "escolar",
+    "preco": 23.90,
+    "imagemCatalogo": "img/IMAGEM PROD/calendario.png",
+    "imagemPrincipal": "img/IMAGEM PROD/calendario 2.png",
+    "miniaturas": [],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/calendario 2.png"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "nome": "Organizador de Mesa",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "",
+    "preco": 49.90,
+    "promocao": true,
+    "desconto": 20,
+    "imagemCatalogo": "img/IMAGEM PROD/organizador.png",
+    "imagemPrincipal": "img/IMAGEM PROD/organizador 2.png",
+    "miniaturas": [
+    ],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/organizador 2.png"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "nome": "Memory Card",
+    "descricao": "Garrafa personalizada.",
+    "categoria": "",
+    "preco": 34.90,
+    "imagemCatalogo": "img/IMAGEM PROD/memorycard/memoriecard.png",
+    "imagemPrincipal": "img/IMAGEM PROD/memorycard/memori.png",
+    "miniaturas": [
+      "img/IMAGEM PROD/memorycard/memori.png",
+      "img/IMAGEM PROD/memorycard/miniat.png"
+    ],
+    "variacoes": [
+      {
+        "cor": "#FDF5E6",
+        "img": "img/IMAGEM PROD/memorycard/memori.png"
+      }
+    ]
+  }
+]

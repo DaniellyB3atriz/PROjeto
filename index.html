@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papel & Cia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="bg-blur"></div>
+    <div class="tudo">
+        <!--Header-->
+        <header class="header">
+
+            <section>
+                <a href="#" class="logo">
+                    <img src="./img/logo scor.png" alt="logo">
+                </a>
+
+                <nav class="navbar">
+                    <a href="#home">Home</a>
+                    <a href="#products">Produtos</a>
+                    <a href="#about">Sobre Nós</a>
+                    <a href="#" onclick="abrirChat(); return false;">Atendimento</a>
+                    <a href="#" onclick="abrirLogin(); return false;">Registre-Se</a>
+                </nav>
+
+                <div class="icons">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Buscar Produtos...">
+
+                        <button type="button">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                    <div class="cart">
+                        <img width="48" height="48"
+                            src="https://img.icons8.com/parakeet-line/48/203E6B/shopping-cart.png"
+                            alt="shopping-cart" />
+                        <span id="cart-count">0</span>
+                    </div>
+                </div>
+            </section>
+        </header>
+
+        <div class="home-container">
+
+            <section id="home">
+                <div class="content">
+                    <span class="mini-title">
+                        Tudo para organizar, criar e inspirar
+                    </span>
+                    <h3>
+                        Sua Criatividade <br>
+                        Começa Aqui
+                    </h3>
+                    <p>
+                        Tudo que você precisa para organizar sua rotina
+                        e potencializar suas ideias em um só lugar!!!
+                    </p>
+                    <a href="#products" class="btn">
+                        VER CATÁLOGO
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <div class="beneficios">
+                        <div class="beneficio">
+                            <i class="fa-solid fa-award"></i>
+                            <span>
+                                Produtos de <br>
+                                Qualidade
+                            </span>
+                        </div>
+                        <div class="beneficio">
+                            <i class="fa-solid fa-box"></i>
+                            <span>
+                                Envio para <br>
+                                todo Brasil
+                            </span>
+                        </div>
+                        <div class="beneficio">
+                            <i class="fa-solid fa-lock"></i>
+                            <span>
+                                Compra 100% <br>
+                                Segura
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+        <section class="categorias">
+            <div class="categorias-container">
+                <a href="#school" class="item" onclick="filtrar('escolar'); return false;">
+                    <div class="circulo">
+                        <img src="img/icone/bolinha.png" alt="backpack" />
+                    </div>
+                    <span>ESCOLAR</span>
+                </a>
+                <a href="#pencil" class="item" onclick="filtrar('escrita');return false;">
+                    <div class="circulo">
+                        <img src="img/icone/cione.png" />
+
+                    </div>
+                    <span>ESCRITA</span>
+                </a>
+
+                <a href="#gift" class="item" onclick="filtrar('bottle');return false;">
+                    <div class="circulo">
+                        <img src="img/icone/1.png" />
+                    </div>
+                    <span>GARRAFAS</span>
+                </a>
+                <a href="#BAGS" class="item" onclick="filtrar('bags')">
+                    <div class="circulo">
+                        <img src="img/icone/2.png" />
+                    </div>
+                    <span>BOLSAS</span>
+                </a>
+
+            </div>
+        </section>
+        <div class="promo">
+            <div class="promo-box">
+                <img src="img/desconto1.png">
+                 <button class="pb" onclick="abrirModal(8)">Compre agora!</button>
+            </div>
+            <div class="promo-box">
+                <img src="img/desconto2.png">
+                 <button class="pb" onclick="abrirModal(3)">Compre agora!</button>
+            </div>
+
+        </div>
+
+        <!-- produtos -->
+        <section class="products" id="products">
+            <div class="box-products" id="produtos-container"></div>
+        </section>
+
+
+        <!-- SOBRE -->
+        <section class="sobre-papelaria">
+            <div class="sobre-container">
+
+                <div class="sobre-img">
+                    <img src="img/sobrenos.png" alt="Papelaria Papel & Cia">
+                    <div class="sobre-card">
+                        <span>NOSSA HISTÓRIA</span>
+                        <p>
+                            Criamos produtos que inspiram<br>
+                            organização, criatividade<br>
+                            e momentos especiais.
+                        </p>
+                        <small>PAPEL & CIA</small>
+                    </div>
+                </div>
+                <div class="sobre-texto">
+                    <span class="subtitulo">QUEM SOMOS</span>
+                    <h2>
+                        Papelaria é sobre criatividade,<br>
+                        não apenas materiais
+                    </h2>
+                    <p>A Papel & Cia nasceu para transformar o dia a dia de estudos,trabalho e organização em uma
+                        experiência mais bonita, prática e inspiradora.
+                    </p>
+                    <div class="sobre-info">
+                        <h4>Produtos Escolares</h4>
+                        <p>Cadernos, planners, estojos e kits pensados para deixar sua rotina mais organizada.</p>
+                    </div>
+                    <div class="sobre-info">
+                        <h4>Estilo e Personalização</h4>
+                        <p>Itens modernos, delicados e funcionais para combinar com o seu jeito de estudar.</p>
+                    </div>
+                    <a href="#" class="btn-sobre">CONHEÇA MAIS</a>
+                </div>
+
+            </div>
+            <div class="sobre-numeros">
+                <div>
+                    <h3>1.4K+</h3>
+                    <p>Produtos Vendidos</p>
+                </div>
+
+                <div>
+                    <h3>720+</h3>
+                    <p>Pedidos Entregues</p>
+                </div>
+
+                <div>
+                    <h3>899+</h3>
+                    <p>Clientes Felizes</p>
+                </div>
+
+                <div>
+                    <h3>15+</h3>
+                    <p>Produtos Exclusivos</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- INFORMAÇÕES -->
+        <section class="pay">
+            <div class="payment-container">
+                <div class="frete">
+                    <img width="50" height="50" src="https://img.icons8.com/ios/50/in-transit--v1.png"
+                        alt="in-transit--v1" />
+                    <h3>Frete expresso
+                        <p>grande SP</p>
+                    </h3>
+                </div>
+                <div class="credit">
+                    <img width="50" height="50" src="https://img.icons8.com/ios/50/bank-card-back-side--v1.png"
+                        alt="bank-card-back-side--v1" />
+                    <h3>Parcele em até 12X
+                        <p>No cartão de crédito</p>
+                    </h3>
+                </div>
+                <div class="wats">
+                    <img width="50" height="50" src="https://img.icons8.com/ios/50/whatsapp--v1.png"
+                        alt="whatsapp--v1" />
+                    <h3>atendimento
+                        <p>personalizado</p>
+                    </h3>
+                </div>
+                <div class="safe">
+                    <img width="50" height="50" src="https://img.icons8.com/ios/50/lock-2.png" alt="lock-2" />
+                    <h3>compra segura</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+
+        <footer class="footer">
+            <div class="footer-container">
+
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#products">Explorar</a>
+                    <a href="#<a href="#" onclick="abrirLogin(); return false;">Registre-Se</a>
+                    <a href="#about">Sobre</a>
+                </div>
+
+                <div class="footer-apps">
+                    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                        alt="App Store">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                        alt="Google Play">
+                </div>
+            </div>
+
+            <div class="footer-line"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 S.N Papelaria. Todos os direitos reservados.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!--LOGIN MODAL -->
+    <div id="login" class="login">
+
+        <div class="login-box">
+            <span class="fecharlog" onclick="fecharLogin()">&times;</span>
+            <div class="login-esquerda">
+                <div class="icon-login">
+                    <i class="fa-regular fa-bell"></i>
+                </div>
+                <h2>Fique por dentro</h2>
+                <p>
+                    Receba novidades, promoções e lançamentos exclusivos.
+                </p>
+
+                <div class="input-box">
+                    <i class="fa-regular fa-user"></i>
+                    <input type="text" id="nome" placeholder="Nome">
+                </div>
+
+                <div class="input-box">
+                    <i class="fa-regular fa-envelope"></i>
+                    <input type="text" id="email" placeholder="Email">
+                </div>
+
+                <div class="input-box">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="text" id="tel" placeholder="Celular">
+                </div>
+                <span class="mini-texto">
+                    Você pode cancelar quando quiser.
+                </span>
+
+                <button id="btnSubmit" class="btn-login" type="button" onclick="registrar()">
+                    QUERO RECEBER
+                </button>
+
+            </div>
+
+            <div class="login-direita">
+                <img src="img/fundologin.png" alt="Popup">
+            </div>
+        </div>
+    </div>
+
+    <div id="sucesso" class="sucesso">
+        <i class="fa-solid fa-circle-check"></i>
+        <p>Cadastro realizado com sucesso!</p>
+    </div>
+
+
+    <!--CAARRINHO CONFIG -->
+    <aside>
+        <div class="cart-sidebar" id="cart-sidebar">
+            <div class="cart-top">
+                <h2>Seu Carrinho</h2>
+                <button class="close">&times;</button>
+            </div>
+
+            <div class="cart-items"></div>
+
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cart-total-price">R$ 0,00</strong>
+            </div>
+
+            <div class="btn-cart">
+                <button class="checkOut">Finalizar</button>
+                <button class="continue">Continue comprando</button>
+            </div>
+        </div>
+    </aside>
+
+    <!--MODAL PRODUTOS-->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="fechar" onclick="fecharModal()">&times;</span>
+            <div class="produto-modal">
+
+                <div class="lado-esquerdo">
+                    <div class="miniaturas" id="miniaturas-container"></div>
+                    <div class="imagem-principal">
+                        <img id="imagemProduto" src="">
+                    </div>
+                </div>
+
+                <div class="lado-direito">
+                    <h2 id="tituloProduto"></h2>
+                    <p class="preco">R$</p>
+                    <hr>
+                    <p class="label">Escolha a cor</p>
+                    <div class="cores" id="coresContainer"></div>
+                    <p class="label">PErsonalize com seu nome</p>
+
+                    <input type="text" id="nomePersonalizado" placeholder="Digite seu nome">
+
+                    <div class="preview">
+                        <span>PRÉVIA</span>
+                        <strong id="previewNome">Seu Nome</strong>
+                    </div>
+
+                    <label class="dont-button">
+                        <input type="checkbox" id="dont">
+                        <span>Não quero personalizar</span>
+                    </label>
+
+                    <hr class="hr2">
+                    <button class="btn-carrinho" onclick="adicionarCarrinho()">
+                        ADICIONAR AO CARRINHO
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--CHATBOT-->
+
+    <div class="bot-icon" onclick="abrirChat()">
+        <img id="bot-img" src="https://img.icons8.com/ios-filled/50/F0F0F0/speech-bubble--v1.png" alt="chat" />
+    </div>
+
+    <div id="chatbot">
+        <div id="chat-header">💬 Atendimento</div>
+
+        <div id="chat-box"></div>
+
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="Digite sua mensagem...">
+            <button onclick="enviarMensagem()">Enviar</button>
+        </div>
+    </div>
+
+    <button id="topbtn">
+        ↾
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
